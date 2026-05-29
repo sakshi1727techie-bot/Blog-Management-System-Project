@@ -1,0 +1,782 @@
+﻿body {
+    margin: 0;
+    font-family: "Segoe UI", sans-serif;
+    background: #f0f2f5;
+}
+
+/* MAIN CONTAINER */
+.container {
+    width: 700px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* TITLE */
+.titleMain {
+    text-align: center;
+    color: #0a66c2;
+    font-size: 28px;
+}
+
+/* CREATE BOX */
+.create-box {
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+}
+
+/* POST CARD */
+.post-card {
+    background: white;
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+/* HEADER */
+.post-header {
+    display: flex;
+    justify-content: space-between;
+    color: #0a66c2;
+}
+
+/* TITLE */
+.post-title {
+    margin: 10px 0;
+    font-size: 18px;
+}
+
+/* CONTENT */
+.post-content {
+    color: #444;
+}
+
+/* ACTION BUTTONS */
+.post-actions button {
+    margin-right: 10px;
+    padding: 6px 12px;
+    border: none;
+    background: #eef3f8;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+    .post-actions button:hover {
+        background: #d0e4ff;
+    }
+
+/* COMMENTS */
+.comments {
+    margin-top: 10px;
+}
+
+    .comments input {
+        width: 70%;
+        padding: 8px;
+        border-radius: 20px;
+        border: 1px solid #ccc;
+    }
+
+.commentItem {
+    background: #f5f5f5;
+    padding: 5px;
+    margin-top: 5px;
+    border-radius: 6px;
+}
+
+/* BOOKMARK */
+.bookmarkSection {
+    margin-top: 30px;
+    text-align: center;
+}
+
+.viewBtn {
+    padding: 10px 15px;
+    background: #0a66c2;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.miniCard {
+    background: white;
+    margin-top: 10px;
+    padding: 10px;
+    border-radius: 10px;
+}
+/* ================= SAFE BOX MODEL FIX ================= */
+* {
+    box-sizing: border-box;
+}
+
+/* ================= LOGIN FIX ================= */
+.auth-container {
+    width: 90%;
+    max-width: 380px;
+    margin: 80px auto;
+    padding: 30px 20px;
+    background: #fff;
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.15);
+    border: 2px solid #0a66c2;
+    text-align: center;
+}
+
+    /* INPUT FIX */
+    .auth-container input {
+        width: 100%;
+        padding: 12px;
+        margin: 10px 0;
+        border-radius: 12px;
+        border: 1px solid #ccc;
+    }
+
+    /* BUTTON FIX */
+    .auth-container button {
+        width: 100%;
+        padding: 12px;
+        border-radius: 25px;
+        background: #0a66c2;
+        color: white;
+        border: none;
+        cursor: pointer;
+    }
+
+/* ================= POST BOX FIX ================= */
+.container {
+    width: 100%;
+    max-width: 650px;
+    margin: auto;
+    padding: 10px;
+}
+
+/* CREATE BOX FIX */
+.create-box {
+    width: 100%;
+    padding: 15px;
+    background: white;
+    border-radius: 12px;
+}
+
+    /* INPUT + TEXTAREA FIX */
+    .create-box input,
+    .create-box textarea {
+        width: 100%;
+        max-width: 100%;
+        padding: 10px;
+        margin-bottom: 10px;
+        border-radius: 10px;
+        border: 1px solid #ddd;
+    }
+
+/* POST CARD FIX */
+.post-card {
+    width: 100%;
+    margin-top: 15px;
+    padding: 15px;
+    border-radius: 12px;
+    background: white;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 600px) {
+    .container {
+        width: 95%;
+    }
+
+    .auth-container {
+        width: 95%;
+    }
+}
+
+/* ================= DASHBOARD ================= */
+
+.dashboard {
+    display: flex;
+    height: 100vh;
+    background: #f4f6f8;
+    font-family: Arial;
+}
+
+/* LEFT SIDEBAR */
+.sidebar {
+    width: 280px;
+    background: #0a66c2;
+    color: white;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.menu button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background: white;
+    color: #0a66c2;
+    font-weight: bold;
+}
+
+    .menu button:hover {
+        background: #dfefff;
+    }
+
+/* USER CARDS */
+.user-list {
+    margin-top: 20px;
+    overflow-y: auto;
+}
+
+.user-card {
+    background: white;
+    color: black;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+    .user-card:hover {
+        background: #e8f0ff;
+    }
+
+/* LOGOUT */
+.logoutBtn {
+    margin-top: 20px;
+    padding: 10px;
+    border: none;
+    background: red;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* RIGHT SIDE */
+.main {
+    flex: 1;
+    padding: 20px;
+    overflow-y: auto;
+}
+
+/* PROFILE */
+.profileBox {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+/* POSTS */
+.post-card {
+    background: white;
+    padding: 15px;
+    margin-top: 10px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+
+.dash-page {
+    background: #f3f2ef;
+    height: 100vh;
+}
+
+.dash-header {
+    text-align: center;
+    padding: 20px;
+    background: #0a66c2;
+    color: white;
+}
+
+/* MAIN LAYOUT */
+.dash-container {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+
+/* LEFT SQUARE BOX */
+.dash-box {
+    width: 200px;
+    height: 300px;
+    background: white;
+    border-radius: 15px;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+    .dash-box button {
+        padding: 10px;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        background: #eef3f8;
+    }
+
+/* LOGOUT */
+.logout {
+    background: red !important;
+    color: white;
+}
+
+/* RIGHT PANEL */
+.dash-info {
+    flex: 1;
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    min-height: 400px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* CARDS */
+.info-card {
+    background: #f8f9fa;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 10px;
+}
+
+/* ================= DASHBOARD ================= */
+
+.dashboard-container {
+    display: flex;
+    height: 100vh;
+    background: #f4f6f8;
+}
+
+/* SIDEBAR SQUARE */
+.sidebar {
+    width: 220px;
+    background: #0a66c2;
+    color: white;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.dash-title {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.sidebar button {
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+    .sidebar button:hover {
+        background: #004182;
+        color: white;
+    }
+
+/* LOGOUT */
+.logoutBtn {
+    margin-top: auto;
+    background: red;
+    color: white;
+}
+
+/* CONTENT AREA */
+.dashboard-content {
+    flex: 1;
+    padding: 20px;
+}
+
+/* CARD */
+.cardBox {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.1);
+    width: 400px;
+}
+
+/* POSTS GRID */
+.postsGrid {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.postCard {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.1);
+}
+
+.postMeta {
+    margin-top: 10px;
+    color: gray;
+}
+
+
+.postsStats {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.statBox {
+    padding: 15px 25px;
+    border-radius: 12px;
+    color: white;
+    width: 180px;
+}
+
+    .statBox.total {
+        background: #0073b1;
+    }
+
+    .statBox.today {
+        background: #28a745;
+    }
+
+/* ================= TABLE CARD CONTAINER ================= */
+.cardBox {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+    /* ✅ FIX: FULL WIDTH + FULL HEIGHT FEEL */
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+}
+
+    /* ================= TABLE TITLE ================= */
+    .cardBox h2 {
+        margin-bottom: 15px;
+        color: #0a66c2;
+    }
+
+/* ================= TABLE DESIGN ================= */
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+    /* HEADER */
+    .table thead {
+        background: #0a66c2;
+        color: white;
+    }
+
+    .table th {
+        padding: 12px;
+        text-align: left;
+        font-size: 14px;
+    }
+
+    /* ROWS */
+    .table td {
+        padding: 12px;
+        border-bottom: 1px solid #eee;
+        font-size: 14px;
+    }
+
+    /* HOVER EFFECT */
+    .table tbody tr:hover {
+        background: #f3f8ff;
+        transition: 0.2s;
+    }
+
+    /* STRIPED LOOK */
+    .table tbody tr:nth-child(even) {
+        background: #fafafa;
+    }
+
+/* ================= PAGE FULL WIDTH FIX ================= */
+.dashboard-content {
+    width: 100%;
+    min-height: 100vh;
+    background: #f4f6f8;
+    padding: 20px;
+    /* ✅ IMPORTANT FIX */
+    box-sizing: border-box;
+}
+
+/* TABLE WRAP FULL WIDTH */
+.cardBox {
+    width: 100%;
+    background: white;
+}
+
+/* ================= RESPONSIVE TABLE ================= */
+@media (max-width: 768px) {
+    .cardBox {
+        padding: 10px;
+        overflow-x: auto;
+    }
+
+    .table th,
+    .table td {
+        font-size: 12px;
+        padding: 8px;
+    }
+}
+
+/* ================= FULL PAGE SCROLL FIX ================= */
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    background: #f4f6f8; /* same dashboard background */
+}
+
+/* React root fix */
+#root {
+    min-height: 100vh;
+    background: #f4f6f8;
+}
+
+/* Dashboard container full stretch */
+.dashboard-container {
+    min-height: 100vh;
+    height: auto;
+    background: #f4f6f8;
+}
+
+/* Content scroll fix */
+.dashboard-content {
+    min-height: 100vh;
+    background: #f4f6f8;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+/* Prevent white gap at bottom */
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    overflow-x: hidden;
+    background: #f4f6f9; /* same as your page background */
+}
+
+/* IMPORTANT: your main wrapper/container */
+.container, .home-container, .blog-container {
+    width: 100% !important;
+    max-width: 100% !important;
+    padding-left: 10px !important;
+    padding-right: 10px !important;
+    box-sizing: border-box;
+}
+
+/* पूरे page ko clean background */
+body {
+    background: #f5f7fb;
+    margin: 0;
+    font-family: "Segoe UI", sans-serif;
+}
+
+/* Main feed container center */
+.feed-container {
+    display: flex;
+    justify-content: center;
+    padding: 30px 15px;
+}
+
+/* Feed wrapper */
+.feed {
+    width: 100%;
+    max-width: 750px; /* ⭐ main center limit */
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Blog card */
+.blog-card {
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 18px 20px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+    transition: 0.2s ease;
+}
+
+    .blog-card:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+    }
+
+/* Author section */
+.blog-author {
+    font-weight: 600;
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 8px;
+}
+
+/* Blog title */
+.blog-title {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: #222;
+}
+
+/* Blog content */
+.blog-content {
+    font-size: 15px;
+    color: #444;
+    line-height: 1.6;
+}
+
+/* Action buttons */
+.blog-actions {
+    margin-top: 12px;
+    display: flex;
+    gap: 10px;
+}
+
+    .blog-actions button {
+        border: none;
+        padding: 6px 12px;
+        border-radius: 8px;
+        cursor: pointer;
+        font-size: 13px;
+    }
+
+.like-btn {
+    background: #e8f0ff;
+    color: #2d6cdf;
+}
+
+.comment-btn {
+    background: #f1f1f1;
+}
+
+.blog-feed-title {
+    text-align: center;
+    font-size: 32px;
+    font-weight: 700;
+    color: #0a66c2;
+    margin: 20px auto;
+    padding: 12px 25px;
+    /* ⭐ Modern card style */
+    background: white;
+    display: inline-block;
+    border-radius: 12px;
+    /* ⭐ Soft shadow */
+    box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+    /* ⭐ subtle border */
+    border: 1px solid #e0e0e0;
+    letter-spacing: 1px;
+}
+
+/* Center properly */
+.blog-feed-title {
+    display: block;
+    width: fit-content;
+}
+
+    /* Hover effect */
+    .blog-feed-title:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        transition: 0.3s ease;
+    }
+
+.comment-item {
+    position: relative;
+    padding: 8px 35px 8px 10px;
+    margin-bottom: 6px;
+    background: #f3f3f3;
+    border-radius: 8px;
+}
+
+.comment-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.comment-text {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+}
+
+.comment-user {
+    color: #888;
+    font-weight: 500;
+}
+
+.three-dot {
+    position: absolute;
+    right: 10px;
+    top: 8px;
+    cursor: pointer;
+}
+
+.dropdown {
+    position: absolute;
+    right: 10px;
+    top: 28px;
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    width: 90px;
+}
+
+.searchBox {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin: 12px 0; /* 👈 space reduced */
+    padding: 0; /* 👈 extra space removed */
+}
+
+.searchInput {
+    width: 100%;
+    max-width: 650px;
+    padding: 10px 16px; /* 👈 height reduced */
+    font-size: 14px;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    outline: none;
+    background: #fff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+    transition: 0.25s ease;
+}
+
+    .searchInput::placeholder {
+        color: #9aa0a6;
+    }
+
+    .searchInput:focus {
+        border-color: #3b82f6;
+        box-shadow: 0 6px 18px rgba(59, 130, 246, 0.18);
+    }
+
+

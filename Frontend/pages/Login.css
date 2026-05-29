@@ -1,0 +1,83 @@
+/* ---------------- BODY ---------------- */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #f3f2ef;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* ---------------- AUTH CONTAINER ---------------- */
+.auth-container {
+    width: 360px;
+    padding: 35px 30px;
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.15);
+    text-align: center;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+    .auth-container:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 12px 35px rgba(0,0,0,0.2);
+    }
+
+    /* ---------------- HEADER ---------------- */
+    .auth-container h2 {
+        color: #0a66c2;
+        font-weight: 700;
+        margin-bottom: 25px;
+        font-size: 24px;
+    }
+
+    /* ---------------- INPUTS ---------------- */
+    .auth-container input {
+        width: 100%;
+        padding: 12px 14px;
+        margin: 12px 0;
+        border-radius: 12px;
+        border: 1px solid #ccc;
+        font-size: 15px;
+        transition: border 0.3s ease;
+    }
+
+        .auth-container input:focus {
+            border-color: #0a66c2;
+            outline: none;
+        }
+
+    /* ---------------- BUTTON ---------------- */
+    .auth-container button {
+        width: 100%;
+        padding: 12px 0;
+        margin-top: 15px;
+        border-radius: 25px;
+        background: #eef3f8; /* faint button */
+        color: #0a66c2;
+        font-weight: 600;
+        border: none;
+        cursor: pointer;
+        transition: background 0.3s ease, transform 0.2s ease;
+    }
+
+        .auth-container button:hover {
+            background: #d0e4ff;
+            transform: translateY(-1px);
+        }
+
+    /* ---------------- SIGNUP LINK ---------------- */
+    .auth-container p {
+        margin-top: 18px;
+        font-size: 14px;
+        color: #0a66c2;
+        cursor: pointer;
+        transition: color 0.2s ease;
+    }
+
+        .auth-container p:hover {
+            color: #004182;
+            text-decoration: underline;
+        }
